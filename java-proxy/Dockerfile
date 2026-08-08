@@ -1,5 +1,5 @@
 # Используем официальный образ OpenJDK
-FROM openjdk:17-slim
+FROM openjdk:8u342-jdk-oracle
 
 # Устанавливаем рабочую директорию
 WORKDIR /app
